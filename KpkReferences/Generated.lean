@@ -1379,6 +1379,76 @@ def entityMeasure : List Nat := [4830500]
 def otherRulings : List Nat := [309]
 /-- Line 7199: може бути оскаржена в апеляційному порядку. -/
 def feedingRuling : List Nat := [2060100]
+/-- Line 8135: п'ятою / шостою. -/
+def identificationRefersTo : List Nat := [5, 6]
+/-- Line 8090: 4. -/
+def unseenIdentification : List Nat := [4]
+/-- Line 8096: 6. -/
+def photoIdentification : List Nat := [6]
+/-- Line 672: без обмеження в часі та кількості у робочі вихідні святкові неробочі дні в будь який час. -/
+def meetingAnyTime : List Nat := [12]
+/-- Line 1892: 8 / 20. -/
+def meetingHours : List Nat := [8, 20]
+/-- Line 2894: третьою. -/
+def specialistCertificates : List Nat := [3]
+/-- Line 8654: 3. -/
+def partThreeOf2451 : List Nat := [3]
+/-- Line 6764: зобов'язаний постановити ухвалу про відмову / всіх. -/
+def refusalIfNotAll : List Nat := [2]
+/-- Line 6770: 4. -/
+def lighterIfNotThird : List Nat := [4]
+/-- Line 720: лише на підставі вмотивованого судового рішення. -/
+def onlyByCourt : List Nat := [16]
+/-- Line 5804: директора національного антикорупційного бюро україни / попередній арешт. -/
+def arrestByDirector : List Nat := [170]
+/-- Line 3752: не знав і не міг знати. -/
+def confiscationUnless : List Nat := [9]
+/-- Line 3791: знав. -/
+def confiscationOnlyIf : List Nat := [10]
+/-- Line 4298: годинами / днями / місяцями. -/
+def termUnits : List Nat := [1, 2, 3]
+/-- Line 7796: двадцяти / діб. -/
+def termInAnotherUnit : List Nat := [20]
+/-- Line 4649: 8. -/
+def detentionListed : List Nat := [8]
+/-- Line 4652: 9. -/
+def preventiveListed : List Nat := [9]
+/-- Line 6134: тимчасовим запобіжним заходом є затримання особи. -/
+def detentionIsPreventive : List Nat := [176]
+/-- Line 15339: працівнику національного антикорупційного бюро україни / керівником спеціалізованої антикорупційної прокуратури. -/
+def bureauStaffInPointTwo : List Nat := [2]
+/-- Line 15345: працівникам національного антикорупційного бюро україни / генеральним прокурором або його заступником. -/
+def bureauStaffInPointThree : List Nat := [3]
+/-- Line 15846: прокурора представника юридичної особи. -/
+def hearingWithTwo : List Nat := [1]
+/-- Line 15867: потерпілого його представника та законного представника цивільного позивача. -/
+def hearingWithMore : List Nat := [2]
+/-- Line 17247: 13 1 / в порядку адміністративного судочинства. -/
+def administrativeProcedureFor : List Nat := [1301]
+/-- Line 17157: 13 1. -/
+def localCourtAlsoTakes : List Nat := [1301]
+/-- Line 10250: до повідомлення особі про підозру. -/
+def extensionBeforeSuspicionMotion : List Nat := [2]
+/-- Line 10304: до повідомлення особі про підозру. -/
+def extensionBeforeSuspicionRefusal : List Nat := [4]
+/-- Line 11166: повернути кримінальне провадження прокурору. -/
+def refusedAgreementReturns : List Nat := [314]
+/-- Line 15087: продовжується в загальному порядку. -/
+def refusedAgreementGoesOn : List Nat := [474]
+/-- Line 13254: третьою. -/
+def appealGroundPart : List Nat := [3]
+/-- Line 13989: четвертою. -/
+def cassationGroundPart : List Nat := [4]
+/-- Line 14991: четвертої. -/
+def waivedRightsReferTo : List Nat := [4]
+/-- Line 15012: 4. -/
+def pleaAgreementPart : List Nat := [4]
+/-- Line 15036: 5. -/
+def reconciliationPart : List Nat := [5]
+/-- Line 12831: 24 / після її проголошення. -/
+def sentAfterPronouncement : List Nat := [24]
+/-- Line 17004: 24 / після набрання рішенням законної сили. -/
+def sentAfterEntryIntoForce : List Nat := [24]
 
 theorem reference_count : references.length = 759 := rfl
 theorem self_reference_count : selfReferences.length = 536 := rfl
@@ -1452,6 +1522,51 @@ theorem one_article_two_rules : bureauInvestigates = whoeverStartedInvestigates 
 theorem second_pass_terms :
     arrestMotionWithinDays = [2] ∧ seizedArrestWithinHours = [72] ∧ custodyRulingDays = [60] ∧ custodyInTrialMonths = [2] ∧
       inquiryExtendedToDays = [30] ∧ inquiryExtendedToMonths = [1] := by
+  decide
+
+/-- Article 231 names parts five and six of article 228; the «does not see or hear» regime
+stands in part four. -/
+theorem identification_points_past_part_four :
+    unseenIdentification.all (fun p => !identificationRefersTo.contains p) = true ∧ photoIdentification.all (identificationRefersTo.contains ·) = true := by
+  decide
+
+/-- «At any time» and «from 8 to 20» stand in one sentence of article 44. -/
+theorem any_time_has_hours : meetingHours = [8, 20] ∧ meetingAnyTime = [12] := by
+  decide
+
+/-- Detention is listed beside preventive measures in article 131 and called one in article 176. -/
+theorem detention_listed_apart : detentionListed ≠ preventiveListed ∧ detentionIsPreventive = [176] := by
+  decide
+
+/-- Wordings of the linear read of the first half of the Code. -/
+theorem linear_read_first_half :
+    specialistCertificates = partThreeOf2451 ∧ refusalIfNotAll = [2] ∧ lighterIfNotThird = [4] ∧ onlyByCourt = [16] ∧
+      arrestByDirector = [170] ∧ confiscationUnless = [9] ∧ confiscationOnlyIf = [10] ∧ termUnits = [1, 2, 3] ∧ termInAnotherUnit = [20] := by
+  decide
+
+/-- Point 13-1 of article 537 is sent to administrative procedure and is also listed for the
+local court. -/
+theorem point_13_1_goes_two_ways : administrativeProcedureFor = localCourtAlsoTakes := by
+  decide
+
+/-- The appeal ground names part three of article 469, the cassation ground part four. -/
+theorem appeal_and_cassation_name_different_parts : appealGroundPart ≠ cassationGroundPart := by
+  decide
+
+/-- The consequences of a reconciliation agreement point to part four of article 474, which
+is about the plea agreement; the reconciliation agreement stands in part five. -/
+theorem reconciliation_points_to_the_plea_part :
+    waivedRightsReferTo = pleaAgreementPart ∧ waivedRightsReferTo ≠ reconciliationPart := by
+  decide
+
+/-- The same twenty-four hours run from two moments. -/
+theorem one_term_two_starts : sentAfterPronouncement = sentAfterEntryIntoForce := by
+  decide
+
+/-- Wordings of the linear read of the second half of the Code. -/
+theorem linear_read_second_half :
+    bureauStaffInPointTwo = [2] ∧ bureauStaffInPointThree = [3] ∧ hearingWithTwo = [1] ∧ hearingWithMore = [2] ∧
+      extensionBeforeSuspicionMotion = [2] ∧ extensionBeforeSuspicionRefusal = [4] ∧ refusedAgreementReturns = [314] ∧ refusedAgreementGoesOn = [474] := by
   decide
 
 end KpkReferences.Generated

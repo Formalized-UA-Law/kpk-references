@@ -16815,6 +16815,372 @@
       "values": [
         2060100
       ]
+    },
+    {
+      "line": 8135,
+      "name": "identificationRefersTo",
+      "words": [
+        "п'ятою",
+        "шостою"
+      ],
+      "values": [
+        5,
+        6
+      ]
+    },
+    {
+      "line": 8090,
+      "name": "unseenIdentification",
+      "words": [
+        "4"
+      ],
+      "values": [
+        4
+      ]
+    },
+    {
+      "line": 8096,
+      "name": "photoIdentification",
+      "words": [
+        "6"
+      ],
+      "values": [
+        6
+      ]
+    },
+    {
+      "line": 672,
+      "name": "meetingAnyTime",
+      "words": [
+        "без обмеження в часі та кількості у робочі вихідні святкові неробочі дні в будь який час"
+      ],
+      "values": [
+        12
+      ]
+    },
+    {
+      "line": 1892,
+      "name": "meetingHours",
+      "words": [
+        "8",
+        "20"
+      ],
+      "values": [
+        8,
+        20
+      ]
+    },
+    {
+      "line": 2894,
+      "name": "specialistCertificates",
+      "words": [
+        "третьою"
+      ],
+      "values": [
+        3
+      ]
+    },
+    {
+      "line": 8654,
+      "name": "partThreeOf2451",
+      "words": [
+        "3"
+      ],
+      "values": [
+        3
+      ]
+    },
+    {
+      "line": 6764,
+      "name": "refusalIfNotAll",
+      "words": [
+        "зобов'язаний постановити ухвалу про відмову",
+        "всіх"
+      ],
+      "values": [
+        2
+      ]
+    },
+    {
+      "line": 6770,
+      "name": "lighterIfNotThird",
+      "words": [
+        "4"
+      ],
+      "values": [
+        4
+      ]
+    },
+    {
+      "line": 720,
+      "name": "onlyByCourt",
+      "words": [
+        "лише на підставі вмотивованого судового рішення"
+      ],
+      "values": [
+        16
+      ]
+    },
+    {
+      "line": 5804,
+      "name": "arrestByDirector",
+      "words": [
+        "директора національного антикорупційного бюро україни",
+        "попередній арешт"
+      ],
+      "values": [
+        170
+      ]
+    },
+    {
+      "line": 3752,
+      "name": "confiscationUnless",
+      "words": [
+        "не знав і не міг знати"
+      ],
+      "values": [
+        9
+      ]
+    },
+    {
+      "line": 3791,
+      "name": "confiscationOnlyIf",
+      "words": [
+        "знав"
+      ],
+      "values": [
+        10
+      ]
+    },
+    {
+      "line": 4298,
+      "name": "termUnits",
+      "words": [
+        "годинами",
+        "днями",
+        "місяцями"
+      ],
+      "values": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "line": 7796,
+      "name": "termInAnotherUnit",
+      "words": [
+        "двадцяти",
+        "діб"
+      ],
+      "values": [
+        20
+      ]
+    },
+    {
+      "line": 4649,
+      "name": "detentionListed",
+      "words": [
+        "8"
+      ],
+      "values": [
+        8
+      ]
+    },
+    {
+      "line": 4652,
+      "name": "preventiveListed",
+      "words": [
+        "9"
+      ],
+      "values": [
+        9
+      ]
+    },
+    {
+      "line": 6134,
+      "name": "detentionIsPreventive",
+      "words": [
+        "тимчасовим запобіжним заходом є затримання особи"
+      ],
+      "values": [
+        176
+      ]
+    },
+    {
+      "line": 15339,
+      "name": "bureauStaffInPointTwo",
+      "words": [
+        "працівнику національного антикорупційного бюро україни",
+        "керівником спеціалізованої антикорупційної прокуратури"
+      ],
+      "values": [
+        2
+      ]
+    },
+    {
+      "line": 15345,
+      "name": "bureauStaffInPointThree",
+      "words": [
+        "працівникам національного антикорупційного бюро україни",
+        "генеральним прокурором або його заступником"
+      ],
+      "values": [
+        3
+      ]
+    },
+    {
+      "line": 15846,
+      "name": "hearingWithTwo",
+      "words": [
+        "прокурора представника юридичної особи"
+      ],
+      "values": [
+        1
+      ]
+    },
+    {
+      "line": 15867,
+      "name": "hearingWithMore",
+      "words": [
+        "потерпілого його представника та законного представника цивільного позивача"
+      ],
+      "values": [
+        2
+      ]
+    },
+    {
+      "line": 17247,
+      "name": "administrativeProcedureFor",
+      "words": [
+        "13 1",
+        "в порядку адміністративного судочинства"
+      ],
+      "values": [
+        1301
+      ]
+    },
+    {
+      "line": 17157,
+      "name": "localCourtAlsoTakes",
+      "words": [
+        "13 1"
+      ],
+      "values": [
+        1301
+      ]
+    },
+    {
+      "line": 10250,
+      "name": "extensionBeforeSuspicionMotion",
+      "words": [
+        "до повідомлення особі про підозру"
+      ],
+      "values": [
+        2
+      ]
+    },
+    {
+      "line": 10304,
+      "name": "extensionBeforeSuspicionRefusal",
+      "words": [
+        "до повідомлення особі про підозру"
+      ],
+      "values": [
+        4
+      ]
+    },
+    {
+      "line": 11166,
+      "name": "refusedAgreementReturns",
+      "words": [
+        "повернути кримінальне провадження прокурору"
+      ],
+      "values": [
+        314
+      ]
+    },
+    {
+      "line": 15087,
+      "name": "refusedAgreementGoesOn",
+      "words": [
+        "продовжується в загальному порядку"
+      ],
+      "values": [
+        474
+      ]
+    },
+    {
+      "line": 13254,
+      "name": "appealGroundPart",
+      "words": [
+        "третьою"
+      ],
+      "values": [
+        3
+      ]
+    },
+    {
+      "line": 13989,
+      "name": "cassationGroundPart",
+      "words": [
+        "четвертою"
+      ],
+      "values": [
+        4
+      ]
+    },
+    {
+      "line": 14991,
+      "name": "waivedRightsReferTo",
+      "words": [
+        "четвертої"
+      ],
+      "values": [
+        4
+      ]
+    },
+    {
+      "line": 15012,
+      "name": "pleaAgreementPart",
+      "words": [
+        "4"
+      ],
+      "values": [
+        4
+      ]
+    },
+    {
+      "line": 15036,
+      "name": "reconciliationPart",
+      "words": [
+        "5"
+      ],
+      "values": [
+        5
+      ]
+    },
+    {
+      "line": 12831,
+      "name": "sentAfterPronouncement",
+      "words": [
+        "24",
+        "після її проголошення"
+      ],
+      "values": [
+        24
+      ]
+    },
+    {
+      "line": 17004,
+      "name": "sentAfterEntryIntoForce",
+      "words": [
+        "24",
+        "після набрання рішенням законної сили"
+      ],
+      "values": [
+        24
+      ]
     }
   ],
   "guards": [],
@@ -16822,7 +17188,7 @@
   "counts": {
     "reference": 759,
     "selfReference": 536,
-    "pin": 30
+    "pin": 65
   },
   "tallies": {
     "byKind": {
