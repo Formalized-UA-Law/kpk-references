@@ -1331,6 +1331,54 @@ def militaryExcept : List Nat := [422]
 def securityServiceMilitary : List Nat := [422, 43501]
 /-- Line 7580: 410. -/
 def anticorruptionMilitary : List Nat := [410]
+/-- Line 11034: дев'ятої. -/
+def appealNamesPart : List Nat := [9]
+/-- Line 9830: 8. -/
+def partBeforeTheGap : List Nat := [8]
+/-- Line 9836: 10. -/
+def partAfterTheGap : List Nat := [10]
+/-- Line 17157: 14. -/
+def localCourtTakesPoint : List Nat := [14]
+/-- Line 17175: 14. -/
+def sentencingCourtTakesPoint : List Nat := [14]
+/-- Line 5897: двох. -/
+def arrestMotionWithinDays : List Nat := [2]
+/-- Line 6032: сімдесяти двох. -/
+def seizedArrestWithinHours : List Nat := [72]
+/-- Line 6917: шістдесяти. -/
+def custodyRulingDays : List Nat := [60]
+/-- Line 11604: двох. -/
+def custodyInTrialMonths : List Nat := [2]
+/-- Line 9806: 5 / 6 / 7 / 8 / 9 / 9 1 / 10. -/
+def closureInTrial : List Nat := [5, 6, 7, 8, 9, 901, 10]
+/-- Line 11169: 5 / 8 / 10. -/
+def closureInPreparatory : List Nat := [5, 6, 7, 8, 10]
+/-- Line 19047: 140 / 163 / 164 / 170 / 173 / 206 / 219 / 232 / 233 / 234 / 235 / 245 / 248 / 250 / 294. -/
+def prosecutorPowers : List Nat := [140, 163, 164, 170, 173, 206, 219, 232, 233, 234, 235, 245, 246, 247, 248, 250, 294]
+/-- Line 19104: постанови керівника органу прокуратури про тримання під вартою. -/
+def prosecutorCustodyOrder : List Nat := [615]
+/-- Line 7538: 200. -/
+def bureauInvestigates : List Nat := [200]
+/-- Line 7667: 200. -/
+def whoeverStartedInvestigates : List Nat := [200]
+/-- Line 10641: тридцяти. -/
+def inquiryExtendedToDays : List Nat := [30]
+/-- Line 10689: одного. -/
+def inquiryExtendedToMonths : List Nat := [1]
+/-- Line 13992: оскарженню в касаційному порядку не підлягають. -/
+def noCassation : List Nat := [424]
+/-- Line 18528: може бути оскаржена в касаційному порядку лише прокурором. -/
+def cassationByProsecutor : List Nat := [591]
+/-- Line 3722: 3. -/
+def destroyedByDecision : List Nat := [3]
+/-- Line 3737: 2 / 4. -/
+def motionForPoints : List Nat := [2, 4]
+/-- Line 15609: обмеження. -/
+def entityMeasure : List Nat := [4830500]
+/-- Line 11046: інші ухвали слідчого судді оскарженню не підлягають. -/
+def otherRulings : List Nat := [309]
+/-- Line 7199: може бути оскаржена в апеляційному порядку. -/
+def feedingRuling : List Nat := [2060100]
 
 theorem reference_count : references.length = 759 := rfl
 theorem self_reference_count : selfReferences.length = 536 := rfl
@@ -1376,6 +1424,34 @@ theorem part_four_exceeds_part_two :
 but for article 422. Parts two and five give two more articles of that chapter to other bodies. -/
 theorem military_articles_given_twice :
     (securityServiceMilitary ++ anticorruptionMilitary).filter (fun a => !militaryExcept.contains a) = [43501, 410] := by
+  decide
+
+/-- Article 309 names part nine of article 284; the parts around the gap are eight and ten. -/
+theorem appeal_names_a_part_in_the_gap :
+    appealNamesPart.all (fun p => !(partBeforeTheGap ++ partAfterTheGap).contains p) = true := by
+  decide
+
+/-- Point 14 of article 537 is given to two courts. -/
+theorem point_14_goes_to_two_courts : localCourtTakesPoint = sentencingCourtTakesPoint := by
+  decide
+
+/-- The preparatory hearing closes on fewer grounds than the trial: points 9 and 9-1 are missing. -/
+theorem preparatory_list_is_shorter :
+    closureInTrial.filter (fun p => !closureInPreparatory.contains p) = [9, 901] := by
+  decide
+
+/-- Article 100: a court decision is needed for point 3, the motion is filed for points 2 and 4. -/
+theorem point_three_has_no_motion : destroyedByDecision.all (fun p => !motionForPoints.contains p) = true := by
+  decide
+
+/-- Article 200 of the Criminal Code is named for the Bureau and for whichever body started. -/
+theorem one_article_two_rules : bureauInvestigates = whoeverStartedInvestigates := by
+  decide
+
+/-- The terms of the second pass stand as written, each in its own unit: no unit is converted. -/
+theorem second_pass_terms :
+    arrestMotionWithinDays = [2] ∧ seizedArrestWithinHours = [72] ∧ custodyRulingDays = [60] ∧ custodyInTrialMonths = [2] ∧
+      inquiryExtendedToDays = [30] ∧ inquiryExtendedToMonths = [1] := by
   decide
 
 end KpkReferences.Generated

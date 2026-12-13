@@ -16525,6 +16525,296 @@
       "values": [
         410
       ]
+    },
+    {
+      "line": 11034,
+      "name": "appealNamesPart",
+      "words": [
+        "дев'ятої"
+      ],
+      "values": [
+        9
+      ]
+    },
+    {
+      "line": 9830,
+      "name": "partBeforeTheGap",
+      "words": [
+        "8"
+      ],
+      "values": [
+        8
+      ]
+    },
+    {
+      "line": 9836,
+      "name": "partAfterTheGap",
+      "words": [
+        "10"
+      ],
+      "values": [
+        10
+      ]
+    },
+    {
+      "line": 17157,
+      "name": "localCourtTakesPoint",
+      "words": [
+        "14"
+      ],
+      "values": [
+        14
+      ]
+    },
+    {
+      "line": 17175,
+      "name": "sentencingCourtTakesPoint",
+      "words": [
+        "14"
+      ],
+      "values": [
+        14
+      ]
+    },
+    {
+      "line": 5897,
+      "name": "arrestMotionWithinDays",
+      "words": [
+        "двох"
+      ],
+      "values": [
+        2
+      ]
+    },
+    {
+      "line": 6032,
+      "name": "seizedArrestWithinHours",
+      "words": [
+        "сімдесяти двох"
+      ],
+      "values": [
+        72
+      ]
+    },
+    {
+      "line": 6917,
+      "name": "custodyRulingDays",
+      "words": [
+        "шістдесяти"
+      ],
+      "values": [
+        60
+      ]
+    },
+    {
+      "line": 11604,
+      "name": "custodyInTrialMonths",
+      "words": [
+        "двох"
+      ],
+      "values": [
+        2
+      ]
+    },
+    {
+      "line": 9806,
+      "name": "closureInTrial",
+      "words": [
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "9 1",
+        "10"
+      ],
+      "values": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        901,
+        10
+      ]
+    },
+    {
+      "line": 11169,
+      "name": "closureInPreparatory",
+      "words": [
+        "5",
+        "8",
+        "10"
+      ],
+      "values": [
+        5,
+        6,
+        7,
+        8,
+        10
+      ]
+    },
+    {
+      "line": 19047,
+      "name": "prosecutorPowers",
+      "words": [
+        "140",
+        "163",
+        "164",
+        "170",
+        "173",
+        "206",
+        "219",
+        "232",
+        "233",
+        "234",
+        "235",
+        "245",
+        "248",
+        "250",
+        "294"
+      ],
+      "values": [
+        140,
+        163,
+        164,
+        170,
+        173,
+        206,
+        219,
+        232,
+        233,
+        234,
+        235,
+        245,
+        246,
+        247,
+        248,
+        250,
+        294
+      ]
+    },
+    {
+      "line": 19104,
+      "name": "prosecutorCustodyOrder",
+      "words": [
+        "постанови керівника органу прокуратури про тримання під вартою"
+      ],
+      "values": [
+        615
+      ]
+    },
+    {
+      "line": 7538,
+      "name": "bureauInvestigates",
+      "words": [
+        "200"
+      ],
+      "values": [
+        200
+      ]
+    },
+    {
+      "line": 7667,
+      "name": "whoeverStartedInvestigates",
+      "words": [
+        "200"
+      ],
+      "values": [
+        200
+      ]
+    },
+    {
+      "line": 10641,
+      "name": "inquiryExtendedToDays",
+      "words": [
+        "тридцяти"
+      ],
+      "values": [
+        30
+      ]
+    },
+    {
+      "line": 10689,
+      "name": "inquiryExtendedToMonths",
+      "words": [
+        "одного"
+      ],
+      "values": [
+        1
+      ]
+    },
+    {
+      "line": 13992,
+      "name": "noCassation",
+      "words": [
+        "оскарженню в касаційному порядку не підлягають"
+      ],
+      "values": [
+        424
+      ]
+    },
+    {
+      "line": 18528,
+      "name": "cassationByProsecutor",
+      "words": [
+        "може бути оскаржена в касаційному порядку лише прокурором"
+      ],
+      "values": [
+        591
+      ]
+    },
+    {
+      "line": 3722,
+      "name": "destroyedByDecision",
+      "words": [
+        "3"
+      ],
+      "values": [
+        3
+      ]
+    },
+    {
+      "line": 3737,
+      "name": "motionForPoints",
+      "words": [
+        "2",
+        "4"
+      ],
+      "values": [
+        2,
+        4
+      ]
+    },
+    {
+      "line": 15609,
+      "name": "entityMeasure",
+      "words": [
+        "обмеження"
+      ],
+      "values": [
+        4830500
+      ]
+    },
+    {
+      "line": 11046,
+      "name": "otherRulings",
+      "words": [
+        "інші ухвали слідчого судді оскарженню не підлягають"
+      ],
+      "values": [
+        309
+      ]
+    },
+    {
+      "line": 7199,
+      "name": "feedingRuling",
+      "words": [
+        "може бути оскаржена в апеляційному порядку"
+      ],
+      "values": [
+        2060100
+      ]
     }
   ],
   "guards": [],
@@ -16532,7 +16822,7 @@
   "counts": {
     "reference": 759,
     "selfReference": 536,
-    "pin": 6
+    "pin": 30
   },
   "tallies": {
     "byKind": {
