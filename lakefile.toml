@@ -1,0 +1,6 @@
+name = "kpkReferences"
+version = "0.1.0"
+defaultTargets = ["KpkReferences"]
+
+[[lean_lib]]
+name = "KpkReferences"
