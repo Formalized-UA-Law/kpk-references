@@ -1325,6 +1325,12 @@ def heldHoursPartTwo : List Nat := [3]
 def heldHoursPointOne : List Nat := [72, 1, 3]
 /-- Line 10575: двадцяти чотирьох / 4. -/
 def heldHoursPointTwo : List Nat := [24, 4]
+/-- Line 7574: 422. -/
+def militaryExcept : List Nat := [422]
+/-- Line 7523: 422 / 435 1. -/
+def securityServiceMilitary : List Nat := [422, 43501]
+/-- Line 7580: 410. -/
+def anticorruptionMilitary : List Nat := [410]
 
 theorem reference_count : references.length = 759 := rfl
 theorem self_reference_count : selfReferences.length = 536 := rfl
@@ -1364,6 +1370,12 @@ theorem self_references_missing :
 point 4) than the three hours part two gives for any detention. -/
 theorem part_four_exceeds_part_two :
     heldHoursPartTwo = [3] ∧ heldHoursPointOne = [72, 1, 3] ∧ heldHoursPointTwo = [24, 4] ∧ 3 < 24 ∧ 24 < 72 := by
+  decide
+
+/-- Part one of article 216 gives the military offences to the State Bureau of Investigation
+but for article 422. Parts two and five give two more articles of that chapter to other bodies. -/
+theorem military_articles_given_twice :
+    (securityServiceMilitary ++ anticorruptionMilitary).filter (fun a => !militaryExcept.contains a) = [43501, 410] := by
   decide
 
 end KpkReferences.Generated

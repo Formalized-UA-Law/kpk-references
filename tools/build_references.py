@@ -53,10 +53,13 @@ PINS = [
     (10575, "heldHoursPointTwo",
      r"^2 до (\S+ \S+) годин за умови передбаченої пунктом (\d) частини першої цієї статті$",
      ("двадцяти чотирьох", "4"), (24, 4)),
+    (7574, "militaryExcept", r"^3 проти встановленого порядку несення військової служби військові кримінальні правопорушення крім кримінальних правопорушень передбачених статтею (\d+) кримінального кодексу україни$", ("422",), (422,)),
+    (7523, "securityServiceMilitary", r"^2 слідчі органи безпеки здійснюють досудове розслідування .* 359 (422) (435 1) 436 ", ("422", "435 1"), (422, 43501)),
+    (7580, "anticorruptionMilitary", r"^5 детективи національного антикорупційного бюро україни здійснюють досудове розслідування .* 369 2 (410) кримінального кодексу україни", ("410",), (410,)),
 ]
 GUARDS = []
 
-EXPECTED_COUNTS = {'reference': 759, 'selfReference': 536, 'pin': 3}
+EXPECTED_COUNTS = {'reference': 759, 'selfReference': 536, 'pin': 6}
 EXPECTED_TALLIES = {'byKind': {'article': 340, 'bareArticle': 65, 'other': 53, 'part': 239, 'point': 62},
  'notInForce': [],
  'anchorMissing': [],
@@ -72,6 +75,12 @@ EXTRA_LEAN = [
     "point 4) than the three hours part two gives for any detention. -/",
     "theorem part_four_exceeds_part_two :",
     "    heldHoursPartTwo = [3] ∧ heldHoursPointOne = [72, 1, 3] ∧ heldHoursPointTwo = [24, 4] ∧ 3 < 24 ∧ 24 < 72 := by",
+    "  decide",
+    "",
+    "/-- Part one of article 216 gives the military offences to the State Bureau of Investigation",
+    "but for article 422. Parts two and five give two more articles of that chapter to other bodies. -/",
+    "theorem military_articles_given_twice :",
+    "    (securityServiceMilitary ++ anticorruptionMilitary).filter (fun a => !militaryExcept.contains a) = [43501, 410] := by",
     "  decide",
     "",
 ]
@@ -424,6 +433,20 @@ def check_guards(lines: list[str]) -> list[dict]:
     return found
 
 
+def check_blocks(lines: list[str]) -> list[dict]:
+    """The body lines between two lines of the text, notes and anchors aside, are exactly the pinned ones."""
+    found: list[dict] = []
+    for name, first, last, expected in globals().get("BLOCKS", []):
+        hits = [
+            n for n in range(first, last + 1)
+            if lines[n - 1].strip() and not lines[n - 1].lstrip().startswith(">") and not ANCHOR_RE.match(lines[n - 1])
+        ]
+        if hits != list(expected):
+            raise ParseError(f"block {name}: lines {hits}")
+        found.append({"name": name, "lines": hits})
+    return found
+
+
 def tallies(data: dict) -> dict:
     return reference_tallies(data["references"], data["selfReferences"], data["duplicatePoints"])
 
@@ -594,6 +617,7 @@ def build(corpus: Path, skeleton: Path) -> dict:
         "duplicatePoints": parsed["duplicatePoints"],
         "pins": number_pins(lines),
         "guards": check_guards(lines),
+        "blocks": check_blocks(lines),
     }
     data["counts"] = {
         "reference": len(data["references"]),

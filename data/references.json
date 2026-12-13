@@ -16493,13 +16493,46 @@
         24,
         4
       ]
+    },
+    {
+      "line": 7574,
+      "name": "militaryExcept",
+      "words": [
+        "422"
+      ],
+      "values": [
+        422
+      ]
+    },
+    {
+      "line": 7523,
+      "name": "securityServiceMilitary",
+      "words": [
+        "422",
+        "435 1"
+      ],
+      "values": [
+        422,
+        43501
+      ]
+    },
+    {
+      "line": 7580,
+      "name": "anticorruptionMilitary",
+      "words": [
+        "410"
+      ],
+      "values": [
+        410
+      ]
     }
   ],
   "guards": [],
+  "blocks": [],
   "counts": {
     "reference": 759,
     "selfReference": 536,
-    "pin": 3
+    "pin": 6
   },
   "tallies": {
     "byKind": {
